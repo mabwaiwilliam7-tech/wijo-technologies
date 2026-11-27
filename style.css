@@ -1,132 +1,230 @@
-body {
-    background-color: #f0f4f8;
-    font-family: arial, sans-serif;
-    text-align: center;
+/* WIJO TECHNOLOGIES */
+
+* {
     margin: 0;
-    padding: 40px;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-h1 {
-    color: #0077cc;
-    font-size: 36px;
+html {
+    scroll-behavior: smooth;
 }
 
-button {
-    background-color: #0077cc;
-    color: white;
-    padding: 12px 25px;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
+body {
+    font-family: Arial, sans-serif;
+    background: #081225;
+    color: #ffffff;
+    line-height: 1.6;
 }
+
+/* HEADER */
 
 header {
-    background-color: #071b35;
-    color: white;
-    padding: 20px;
+    background: #101f38;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
 }
 
 header h1 {
-    color: white;
+    color: #00c8ff;
+    font-size: 25px;
 }
 
 nav {
-    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 15px;
     font-weight: bold;
 }
 
 nav a:hover {
-    color: #00bfff;
+    color: #00c8ff;
 }
 
+/* SECTIONS */
+
 section {
-    padding: 50px 20px;
-    min-height: 150px;
+    padding: 80px 8%;
+    text-align: center;
 }
 
 #home {
-    background-color: #dceeff;
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient( 135deg, #081225, #123c65 );
 }
 
-#about {
-    background-color: white;
+#home h2 {
+    font-size: 42px;
+    color: #00c8ff;
+    margin-bottom: 15px;
 }
 
-#services {
-    background-color: #eef3f8;
+section h2 {
+    color: #00c8ff;
+    margin-bottom: 20px;
 }
 
-#contact {
-    background-color: white;
-}
-
-footer {
-    background-color: #071b35;
-    color: white;
-    padding: 15px;
-}
-
-form {
-    max-width: 400px;
+section p {
+    max-width: 750px;
     margin: auto;
 }
 
-input, textarea {
-    width: 100%;
-    padding: 12px;
-    margin: 10px 0;
-    border: 1px solid #ccc;
+/* BUTTONS */
+
+button {
+    background: #00aaff;
+    color: white;
+    padding: 13px 28px;
+    border: none;
     border-radius: 6px;
-    box-sizing: border-box;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: #0077cc;
+}
+
+/* CONTACT FORM */
+
+form {
+    max-width: 500px;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 14px;
+    border-radius: 6px;
+    border: 1px solid #34506e;
+    background: #101f38;
+    color: white;
     font-size: 16px;
 }
 
 textarea {
-    height: 120px;
-    resize: vertical;
+    min-height: 120px;
 }
 
-form button {
-    width: 100%;
+/* FOOTER */
+
+footer {
+    background: #101f38;
+    padding: 25px;
+    text-align: center;
+    color: #aabb00;
 }
 
-/* Responsive Navigation */
+/* MOBILE RESPONSIVE */
 
 @media (max-width: 600px) {
-
     header {
-        padding: 15px;
+        flex-direction: column;
+        gap: 15px;
     }
-
-    header h1 {
-        font-size: 24px;
+    nav {
+        justify-content: center;
+        gap: 12px;
     }
-
-    nav a {
-        display: inline-block;
-        margin: 8px;
-        font-size: 14px;
+    #home h2 {
+        font-size: 30px;
     }
-
     section {
-        padding: 30px 15px;
+        padding: 55px 6%;
     }
+}
 
-    h2 {
-        font-size: 23px;
+/* SERVICES CARDS */
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.service-card {
+    background: #101f38;
+    padding: 30px 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.service-card;hover {
+    transform: translateY(-8px);
+    border-color: #00c8ff;
+    box-shadow: 0 8px 25px rgba(0, 200, 255, 0.15);
+}
+
+.service-card h3 {
+    color: 00c8ff;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #c4d2e2;
+}
+
+@media (max-width: 768px) {
+    .services-container {
+        grid-template-columns: 1fr;
     }
+}
 
-    form {
-        width: 100%;
-    }
+/* ABOUT US SECTION */
+.about-intro {
+    max-width: 800px;
+    margin: 0 auto 35px;
+    color: #c4d2e2;
+    font-size: 18px;
+}
 
-    button {
-        width: 100%;
+.about-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.about-card {
+    background: #101f38;
+    padding: 30px 20px;
+    border-radius: 12px;
+    border: 1px solid #17466a;
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-8px);
+    border-color: #00c8ff;
+}
+
+.about-card h3 {
+    color: #00c8ff;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    color: #c4d2e2;
+}
+
+@media (max-width: 768px) {
+    .about-container {
+        grid-template-columns: 1fr;
     }
 }

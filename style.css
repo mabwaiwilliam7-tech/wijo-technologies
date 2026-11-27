@@ -228,3 +228,62 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+/* WHATSAPP CONTACT */
+
+.whatsapp-contact {
+    margin: 35px auto;
+    padding: 25px;
+    max-width: 600px;
+    background: #101f38;
+    border-radius: 12px;
+    border: 1px solid #17466a;
+}
+
+.whatsapp-contact h3 {
+    color: #00c8ff;
+    margin-bottom: 12px;
+}
+
+.whatsapp-button {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.whatsapp-button:hover {
+    background: #128C7E;
+}
+
+/* OFFICIAL SOCIAL MEDIA */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.social-links a {
+    display: inline-block;
+    background: #101f38;
+    color: #00c8ff;
+    border: 1px solid #00c8ff;
+    padding: 14px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    background: #00aaff;
+    color: white;
+    transform: translateY(-5px);
+}
